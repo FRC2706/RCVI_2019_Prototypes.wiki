@@ -7,15 +7,15 @@
 2. Set up Plyboy Jr 
 * Connect with USB to roboRio
 * Turn roboRio on
-* Connect to router with ethernet or wirelessly (Wifi: AndroidServerWiFi)
+* Connect to router with ethernet or wirelessly (Wifi: AndroidServerWiFi) (Ethernet is preferred)
 * Plug in xbox controller to computer
 
 3. Test the program
 * Go to a window and find anaconda prompt
 * Type conda activate ntstub
 * Find the directory 
-* Find python joystick -crosshairs2.py
-* Go to terminal and type: ping 10.27.6.100
+* Enter python joystick -crosshairs2.py
+* Go to dos terminal and type: ping 10.27.6.100
 * In terminal, find folder with OutlineViewer file
 * Run OutlineViewer by typing java -jar OutlineViewer...
 * Set server location to 10.27.6.100
