@@ -7,18 +7,20 @@
 2. Set up Plyboy Jr 
 * Connect with USB to roboRio
 * Turn roboRio on
-* Connect to router with ethernet or wirelessly (Wifi: AndroidServerWiFi) (Ethernet is preferred)
+* Connect to router with ethernet or wirelessly (Wifi: AndroidServerWiFi) 
 * Plug in xbox controller to computer
 
 3. Test the program
-* Go to a window and find anaconda prompt
+* Go to anaconda prompt
 * Type conda activate ntstub
-* Find the directory 
+* cd /Bob/FRC/brian
 * Enter python joystick -crosshairs2.py
+* Start a dos terminal
 * Go to dos terminal and type: ping 10.27.6.100
-* In terminal, find folder with OutlineViewer file
-* Run OutlineViewer by typing java -jar OutlineViewer...
+* cd /Bob/FRC/Outline Viewer
+* Run OutlineViewer by entering java -jar OutlineViewer
 * Set server location to 10.27.6.100
+* Turn on server mode (even though Brian said to not put it on)
 * Start it and scroll down to PathFinder 
 * If you press the right button on the controller, the distance and heading should change
 * Deploy vs code pathfinder and open message console
