@@ -20,7 +20,7 @@
 * Go to dos terminal and type: ping 10.27.6.100 (check everything's connected)
 * cd /Bob/FRC/Outline Viewer
 * Run OutlineViewer by entering java -jar OutlineViewer
-* Set server location to 10.27.6.100 (or whichever works ex. 101)
+* Set server location to 10.27.6. (whichever ip address works: 2 / 240 / 100 / 101)
 * Start it and scroll down to PathFinder 
 * If you press the right button on the controller, the distance and heading should change
 * Deploy vs code pathfinder and open message console
